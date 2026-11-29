@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 29 November 2026 &nbsp;·&nbsp; 09:16 PM · Sydney time</b>
+  <b>Monday, 30 November 2026 &nbsp;·&nbsp; 05:47 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Sunday 29 November (Sydney)
+### 📅 Today · Monday 30 November (Sydney)
 
-- 5:30pm–6:30pm · 📌 **CPC BAPTISM**
+- 11:30am–12:30pm · 📌 **karsher interview**
 
-<sub>🔄 Updated 09:16 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 05:47 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
