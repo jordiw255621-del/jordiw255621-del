@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 29 November 2026 &nbsp;·&nbsp; 01:01 PM · Sydney time</b>
+  <b>Sunday, 29 November 2026 &nbsp;·&nbsp; 09:16 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - 5:30pm–6:30pm · 📌 **CPC BAPTISM**
 
-<sub>🔄 Updated 01:01 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 09:16 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
