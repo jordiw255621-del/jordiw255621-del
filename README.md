@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 30 November 2026 &nbsp;·&nbsp; 08:24 PM · Sydney time</b>
+  <b>Tuesday, 1 December 2026 &nbsp;·&nbsp; 09:46 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,12 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Monday 30 November (Sydney)
+### 📅 Today · Tuesday 1 December (Sydney)
 
-- 11:30am–12:30pm · 📌 **karsher interview**
+- **All day** · 📌 **FELICITYS BDAY**
+- **All day** · 📌 **LICENSE BACK 🥳**
 
-<sub>🔄 Updated 08:24 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 09:46 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
