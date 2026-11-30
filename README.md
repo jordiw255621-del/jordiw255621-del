@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 30 November 2026 &nbsp;·&nbsp; 11:57 AM · Sydney time</b>
+  <b>Monday, 30 November 2026 &nbsp;·&nbsp; 08:24 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,9 +26,9 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Monday 30 November (Sydney)
 
-- 11:30am–12:30pm · 🟢 **karsher interview**  ← now
+- 11:30am–12:30pm · 📌 **karsher interview**
 
-<sub>🔄 Updated 11:57 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 08:24 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
