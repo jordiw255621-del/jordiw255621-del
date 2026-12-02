@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Tuesday, 1 December 2026 &nbsp;·&nbsp; 10:21 PM · Sydney time</b>
+  <b>Wednesday, 2 December 2026 &nbsp;·&nbsp; 08:13 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,12 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Tuesday 1 December (Sydney)
+### 📅 Today · Wednesday 2 December (Sydney)
 
-- **All day** · 📌 **FELICITYS BDAY**
-- **All day** · 📌 **LICENSE BACK 🥳**
+- 1:30pm–2:30pm · 📌 **matrix interview**
 
-<sub>🔄 Updated 10:21 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 08:13 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
