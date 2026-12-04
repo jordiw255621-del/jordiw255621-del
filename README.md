@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 3 December 2026 &nbsp;·&nbsp; 10:35 PM · Sydney time</b>
+  <b>Friday, 4 December 2026 &nbsp;·&nbsp; 06:23 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Thursday 3 December (Sydney)
+### 📅 Today · Friday 4 December (Sydney)
 
-- 3:45pm–5:00pm · 📌 **LUNA PARK INTERVIEW**
+- 3:00am–4:00am · 📌 **HANGOUT W OLD FRIEND**
 
-<sub>🔄 Updated 10:35 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 06:23 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
