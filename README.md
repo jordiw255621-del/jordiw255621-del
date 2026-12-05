@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Saturday, 5 December 2026 &nbsp;·&nbsp; 03:19 PM · Sydney time</b>
+  <b>Sunday, 6 December 2026 &nbsp;·&nbsp; 12:33 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Saturday 5 December (Sydney)
+### 📅 Today · Sunday 6 December (Sydney)
 
-- 6:00pm–7:00pm · 📌 **TINY**
+- 6:00pm–7:00pm · 📌 **HOME**
 
-<sub>🔄 Updated 03:19 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 12:33 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
