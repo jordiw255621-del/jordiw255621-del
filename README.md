@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 6 December 2026 &nbsp;·&nbsp; 12:33 AM · Sydney time</b>
+  <b>Sunday, 6 December 2026 &nbsp;·&nbsp; 08:29 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - 6:00pm–7:00pm · 📌 **HOME**
 
-<sub>🔄 Updated 12:33 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 08:29 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
