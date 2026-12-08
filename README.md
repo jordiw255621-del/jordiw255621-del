@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Tuesday, 8 December 2026 &nbsp;·&nbsp; 10:05 AM · Sydney time</b>
+  <b>Tuesday, 8 December 2026 &nbsp;·&nbsp; 07:09 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,9 +26,9 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Tuesday 8 December (Sydney)
 
-- 10:00am–6:30pm · 🟢 **WORK**  ← now
+- 10:00am–6:30pm · 💼 **WORK**
 
-<sub>🔄 Updated 10:05 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 07:09 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
