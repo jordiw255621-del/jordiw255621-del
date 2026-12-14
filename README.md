@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 13 December 2026 &nbsp;·&nbsp; 09:17 PM · Sydney time</b>
+  <b>Monday, 14 December 2026 &nbsp;·&nbsp; 01:03 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Sunday 13 December (Sydney)
+### 📅 Today · Monday 14 December (Sydney)
 
 _Nothing scheduled — probably grinding OSRS_ 🧢
 
-<sub>🔄 Updated 09:17 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 01:03 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
