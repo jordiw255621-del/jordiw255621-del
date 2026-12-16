@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Wednesday, 16 December 2026 &nbsp;·&nbsp; 05:41 PM · Sydney time</b>
+  <b>Thursday, 17 December 2026 &nbsp;·&nbsp; 04:35 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Wednesday 16 December (Sydney)
+### 📅 Today · Thursday 17 December (Sydney)
 
-- 4:00pm–10:00pm · 🟢 **BOULDERING AT WATERLOO**  ← now
+_Nothing scheduled — probably grinding OSRS_ 🧢
 
-<sub>🔄 Updated 05:41 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 04:35 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
