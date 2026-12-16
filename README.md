@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Wednesday, 16 December 2026 &nbsp;·&nbsp; 12:23 AM · Sydney time</b>
+  <b>Wednesday, 16 December 2026 &nbsp;·&nbsp; 05:41 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,9 +26,9 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Wednesday 16 December (Sydney)
 
-- 4:00pm–10:00pm · 🧗 **BOULDERING AT WATERLOO**
+- 4:00pm–10:00pm · 🟢 **BOULDERING AT WATERLOO**  ← now
 
-<sub>🔄 Updated 12:23 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 05:41 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
