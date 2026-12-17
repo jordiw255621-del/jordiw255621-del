@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 17 December 2026 &nbsp;·&nbsp; 09:31 PM · Sydney time</b>
+  <b>Friday, 18 December 2026 &nbsp;·&nbsp; 03:55 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Thursday 17 December (Sydney)
+### 📅 Today · Friday 18 December (Sydney)
 
-_Nothing scheduled — probably grinding OSRS_ 🧢
+- 4:00pm–9:00pm · 📌 **POWERHOUSE MUSEUM DATE**
 
-<sub>🔄 Updated 09:31 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 03:55 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
