@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Friday, 18 December 2026 &nbsp;·&nbsp; 07:52 AM · Sydney time</b>
+  <b>Friday, 18 December 2026 &nbsp;·&nbsp; 11:01 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - 4:00pm–9:00pm · 📌 **POWERHOUSE MUSEUM DATE**
 
-<sub>🔄 Updated 07:52 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 11:01 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
