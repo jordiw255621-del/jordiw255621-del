@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Friday, 18 December 2026 &nbsp;·&nbsp; 10:15 PM · Sydney time</b>
+  <b>Saturday, 19 December 2026 &nbsp;·&nbsp; 03:47 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Friday 18 December (Sydney)
+### 📅 Today · Saturday 19 December (Sydney)
 
-- 4:00pm–9:00pm · 📌 **POWERHOUSE MUSEUM DATE**
+- **All day** · 📌 **HANGOUT WITH JINU**
 
-<sub>🔄 Updated 10:15 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 03:47 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
