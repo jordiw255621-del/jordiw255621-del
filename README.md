@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Saturday, 19 December 2026 &nbsp;·&nbsp; 09:12 PM · Sydney time</b>
+  <b>Sunday, 20 December 2026 &nbsp;·&nbsp; 02:27 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Saturday 19 December (Sydney)
+### 📅 Today · Sunday 20 December (Sydney)
 
-- **All day** · 📌 **HANGOUT WITH JINU**
+_Nothing scheduled — probably grinding OSRS_ 🧢
 
-<sub>🔄 Updated 09:12 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 02:27 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
