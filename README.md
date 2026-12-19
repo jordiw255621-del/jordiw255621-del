@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Saturday, 19 December 2026 &nbsp;·&nbsp; 03:23 PM · Sydney time</b>
+  <b>Saturday, 19 December 2026 &nbsp;·&nbsp; 09:12 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - **All day** · 📌 **HANGOUT WITH JINU**
 
-<sub>🔄 Updated 03:23 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 09:12 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
