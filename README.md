@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 21 December 2026 &nbsp;·&nbsp; 07:12 AM · Sydney time</b>
+  <b>Monday, 21 December 2026 &nbsp;·&nbsp; 10:31 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - 1:30pm–8:30pm · 📌 **UMINA BEACH**
 
-<sub>🔄 Updated 07:12 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 10:31 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
