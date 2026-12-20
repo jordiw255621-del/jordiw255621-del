@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 20 December 2026 &nbsp;·&nbsp; 10:23 PM · Sydney time</b>
+  <b>Monday, 21 December 2026 &nbsp;·&nbsp; 03:15 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Sunday 20 December (Sydney)
+### 📅 Today · Monday 21 December (Sydney)
 
-_Nothing scheduled — probably grinding OSRS_ 🧢
+- 1:30pm–8:30pm · 📌 **UMINA BEACH**
 
-<sub>🔄 Updated 10:23 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 03:15 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
