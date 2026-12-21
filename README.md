@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 21 December 2026 &nbsp;·&nbsp; 08:38 PM · Sydney time</b>
+  <b>Tuesday, 22 December 2026 &nbsp;·&nbsp; 06:25 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Monday 21 December (Sydney)
+### 📅 Today · Tuesday 22 December (Sydney)
 
-_Nothing scheduled — probably grinding OSRS_ 🧢
+- 4:00am–5:00am · 📌 **XMAS SHOP WITH JINUUUUUU**
 
-<sub>🔄 Updated 08:38 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 06:25 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
