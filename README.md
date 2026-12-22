@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Tuesday, 22 December 2026 &nbsp;·&nbsp; 06:56 PM · Sydney time</b>
+  <b>Wednesday, 23 December 2026 &nbsp;·&nbsp; 02:29 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Tuesday 22 December (Sydney)
+### 📅 Today · Wednesday 23 December (Sydney)
 
-- 4:00am–5:00am · 📌 **XMAS SHOP WITH JINUUUUUU**
+- 12:00pm–7:00pm · 💼 **WORK**
 
-<sub>🔄 Updated 06:56 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 02:29 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
