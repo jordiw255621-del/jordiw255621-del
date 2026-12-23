@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Wednesday, 23 December 2026 &nbsp;·&nbsp; 12:03 PM · Sydney time</b>
+  <b>Wednesday, 23 December 2026 &nbsp;·&nbsp; 06:11 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - 12:00pm–7:00pm · 🟢 **WORK**  ← now
 
-<sub>🔄 Updated 12:03 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 06:11 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
