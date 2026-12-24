@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 24 December 2026 &nbsp;·&nbsp; 05:42 PM · Sydney time</b>
+  <b>Friday, 25 December 2026 &nbsp;·&nbsp; 01:22 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,12 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Thursday 24 December (Sydney)
+### 📅 Today · Friday 25 December (Sydney)
 
 - **All day** · 📌 **SUPER FULL MOON**
+- **All day** · 📌 **FAMILY GATHERING**
 
-<sub>🔄 Updated 05:42 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 01:22 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
