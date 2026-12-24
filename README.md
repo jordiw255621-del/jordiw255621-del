@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 24 December 2026 &nbsp;·&nbsp; 11:34 AM · Sydney time</b>
+  <b>Thursday, 24 December 2026 &nbsp;·&nbsp; 05:42 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,7 +28,7 @@
 
 - **All day** · 📌 **SUPER FULL MOON**
 
-<sub>🔄 Updated 11:34 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 05:42 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
