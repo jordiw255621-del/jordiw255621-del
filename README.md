@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Sunday, 27 December 2026 &nbsp;·&nbsp; 10:14 AM · Sydney time</b>
+  <b>Sunday, 27 December 2026 &nbsp;·&nbsp; 01:34 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,9 +26,9 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Sunday 27 December (Sydney)
 
-- 12:00pm–7:00pm · 💼 **WORK**
+- 12:00pm–7:00pm · 🟢 **WORK**  ← now
 
-<sub>🔄 Updated 10:14 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 01:34 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
