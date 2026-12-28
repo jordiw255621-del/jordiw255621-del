@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 28 December 2026 &nbsp;·&nbsp; 11:24 AM · Sydney time</b>
+  <b>Monday, 28 December 2026 &nbsp;·&nbsp; 06:06 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,10 +26,10 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Monday 28 December (Sydney)
 
-- 8:30am–1:00pm · 🟢 **BIKING WITH ALAN**  ← now
+- 8:30am–1:00pm · 📌 **BIKING WITH ALAN**
 - 12:15pm–1:15pm · 💼 **HEAD TO KYLES HOUSE BEFORE HIS WORK**
 
-<sub>🔄 Updated 11:24 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 06:06 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
