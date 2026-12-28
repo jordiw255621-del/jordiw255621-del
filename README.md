@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Monday, 28 December 2026 &nbsp;·&nbsp; 06:06 PM · Sydney time</b>
+  <b>Tuesday, 29 December 2026 &nbsp;·&nbsp; 04:41 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,12 +24,13 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Monday 28 December (Sydney)
+### 📅 Today · Tuesday 29 December (Sydney)
 
-- 8:30am–1:00pm · 📌 **BIKING WITH ALAN**
-- 12:15pm–1:15pm · 💼 **HEAD TO KYLES HOUSE BEFORE HIS WORK**
+- **All day** · 📌 **ESCAPE ROOM WITH JINU RYAN CARYN**
+- 10:00am–11:00am · 📌 **HAIRCUT**
+- 11:00am–1:30pm · 📌 **DIMSUM**
 
-<sub>🔄 Updated 06:06 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 04:41 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
