@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Tuesday, 29 December 2026 &nbsp;·&nbsp; 04:41 AM · Sydney time</b>
+  <b>Tuesday, 29 December 2026 &nbsp;·&nbsp; 12:15 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -28,9 +28,9 @@
 
 - **All day** · 📌 **ESCAPE ROOM WITH JINU RYAN CARYN**
 - 10:00am–11:00am · 📌 **HAIRCUT**
-- 11:00am–1:30pm · 📌 **DIMSUM**
+- 11:00am–1:30pm · 🟢 **DIMSUM**  ← now
 
-<sub>🔄 Updated 04:41 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 12:15 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
