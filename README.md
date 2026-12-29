@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Tuesday, 29 December 2026 &nbsp;·&nbsp; 07:33 PM · Sydney time</b>
+  <b>Wednesday, 30 December 2026 &nbsp;·&nbsp; 03:46 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,13 +24,12 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Tuesday 29 December (Sydney)
+### 📅 Today · Wednesday 30 December (Sydney)
 
-- **All day** · 📌 **ESCAPE ROOM WITH JINU RYAN CARYN**
-- 10:00am–11:00am · 📌 **HAIRCUT**
-- 11:00am–1:30pm · 📌 **DIMSUM**
+- **All day** · 📌 **POWERHOUSE MUSUEM W CARYN**
+- 12:00pm–5:00pm · 💼 **WORK**
 
-<sub>🔄 Updated 07:33 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 03:46 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
