@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Wednesday, 30 December 2026 &nbsp;·&nbsp; 09:31 AM · Sydney time</b>
+  <b>Wednesday, 30 December 2026 &nbsp;·&nbsp; 01:59 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -27,9 +27,9 @@
 ### 📅 Today · Wednesday 30 December (Sydney)
 
 - **All day** · 📌 **POWERHOUSE MUSUEM W CARYN**
-- 12:00pm–5:00pm · 💼 **WORK**
+- 12:00pm–5:00pm · 🟢 **WORK**  ← now
 
-<sub>🔄 Updated 09:31 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 01:59 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
