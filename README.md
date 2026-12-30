@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Wednesday, 30 December 2026 &nbsp;·&nbsp; 09:23 PM · Sydney time</b>
+  <b>Thursday, 31 December 2026 &nbsp;·&nbsp; 04:51 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,12 +24,12 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Wednesday 30 December (Sydney)
+### 📅 Today · Thursday 31 December (Sydney)
 
-- **All day** · 📌 **POWERHOUSE MUSUEM W CARYN**
-- 12:00pm–5:00pm · 💼 **WORK**
+- **All day** · 📌 **HANGOUT WITH SOJEAN AND ALAN**
+- **All day** · 📌 **SLEEPOVER WITH KEVIN**
 
-<sub>🔄 Updated 09:23 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 04:51 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
