@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 31 December 2026 &nbsp;·&nbsp; 10:34 PM · Sydney time</b>
+  <b>Friday, 1 January 2027 &nbsp;·&nbsp; 05:59 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,12 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Thursday 31 December (Sydney)
+### 📅 Today · Friday 1 January (Sydney)
 
-- **All day** · 📌 **SLEEPOVER WITH KEVIN**
-- **All day** · 📌 **HANGOUT WITH SOJEAN AND ALAN**
+_Nothing scheduled — probably grinding OSRS_ 🧢
 
-<sub>🔄 Updated 10:34 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 05:59 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
