@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Thursday, 31 December 2026 &nbsp;·&nbsp; 02:40 PM · Sydney time</b>
+  <b>Thursday, 31 December 2026 &nbsp;·&nbsp; 10:34 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,10 +26,10 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Thursday 31 December (Sydney)
 
-- **All day** · 📌 **HANGOUT WITH SOJEAN AND ALAN**
 - **All day** · 📌 **SLEEPOVER WITH KEVIN**
+- **All day** · 📌 **HANGOUT WITH SOJEAN AND ALAN**
 
-<sub>🔄 Updated 02:40 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 10:34 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
