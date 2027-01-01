@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Friday, 1 January 2027 &nbsp;·&nbsp; 05:42 PM · Sydney time</b>
+  <b>Saturday, 2 January 2027 &nbsp;·&nbsp; 02:23 AM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -24,11 +24,11 @@
 ## 📅 What I'm Up To
 
 <!--START_SECTION:calendar-->
-### 📅 Today · Friday 1 January (Sydney)
+### 📅 Today · Saturday 2 January (Sydney)
 
-_Nothing scheduled — probably grinding OSRS_ 🧢
+- 12:00pm–7:00pm · 💼 **WORK**
 
-<sub>🔄 Updated 05:42 PM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 02:23 AM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
