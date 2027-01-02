@@ -14,7 +14,7 @@
 
 <p align="center">
   <!--START_SECTION:time-->
-  <b>Saturday, 2 January 2027 &nbsp;·&nbsp; 08:45 AM · Sydney time</b>
+  <b>Saturday, 2 January 2027 &nbsp;·&nbsp; 01:14 PM · Sydney time</b>
   <!--END_SECTION:time-->
 </p>
 
@@ -26,9 +26,9 @@
 <!--START_SECTION:calendar-->
 ### 📅 Today · Saturday 2 January (Sydney)
 
-- 12:00pm–7:00pm · 💼 **WORK**
+- 12:00pm–7:00pm · 🟢 **WORK**  ← now
 
-<sub>🔄 Updated 08:45 AM Sydney · via Google Calendar</sub>
+<sub>🔄 Updated 01:14 PM Sydney · via Google Calendar</sub>
 <!--END_SECTION:calendar-->
 
 <!-- animated rainbow divider -->
